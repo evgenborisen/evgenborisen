@@ -40,7 +40,6 @@
 <a href="https://t.me/evgenborisen"><img height="30" src="https://img.shields.io/badge/Telegram-7BD68F?style=for-the-badge&logo=telegram&logoColor=2E7D44" alt="Telegram"/></a>
 </div>
 <a href="https://www.codewars.com/users/evgenborisen"><img alt="coding" height="30" src="https://img.shields.io/badge/Codewars-2E7D44?style=for-the-badge&logo=Codewars&logoColor=7BD68F"></a>
-<a href="https://www.codewars.com/users/evgenborisen"><img height=30 alt="codewars" src="https://www.codewars.com/users/evgenborisen/badges/large"></a>
 <br>
 
 ## ⚙️ Technology Stack:
